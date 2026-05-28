@@ -1,0 +1,4 @@
+export const STORAGE_KEYS = {
+  ACCESS_TOKEN: "_APP_ACCESS_TOKEN",
+  USER_INFO: "_APP_USER_INFO",
+};
